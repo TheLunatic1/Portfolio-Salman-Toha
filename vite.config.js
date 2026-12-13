@@ -1,6 +1,7 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
+
 function localSeoDevPlugin() {
   const attach = (middlewares) => {
     for (const route of ['/api/seo', '/sitemap.xml', '/robots.txt']) {
