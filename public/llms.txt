@@ -1,44 +1,48 @@
 # Salman Toha — Full Stack & DevOps Engineer
 
-> Frontend Developer at Pixelora Studio, Computer Science undergraduate at Daffodil International University (4th Year), and self-hosted HomeLab DevOps architect.
+> Co-founder of NRAT Labs, an independent engineering studio. Full-stack web engineer (React, Next.js, Node.js), Rust developer (native desktop and network services), and operator of self-hosted Docker and CI/CD infrastructure. Based in Dhaka, Bangladesh.
 
 ## Summary
-Salman Toha is a software engineer based in Dhaka, Bangladesh specializing in resilient full-stack web applications, custom self-hosted server infrastructure, container orchestration, and automated CI/CD deployment pipelines.
-
-- **Current Role**: Frontend Developer @ Pixelora Studio (Apr 2026 — Present)
-- **Education**: Daffodil International University — BSc in Computer Science & Engineering (4th Year, Expected 2026) • HSC GPA: 4.95 / 5.00
-- **Location**: Dhaka, Bangladesh (Available for Remote, On-Site & Hybrid worldwide)
+- **Current Role**: Co-Founder · Full-Stack, DevOps & Automation Lead @ NRAT Labs (2026 — Present) — https://www.nratlabs.com/
+- **Previous Role**: Executive Frontend @ Pixelora Studio (Apr — Dec 2026). Final designation: Executive Frontend Team Lead, Custom Development.
+- **Open Source**: Creator of Glyph, an SSH client, SFTP browser, tunnel manager and MCP server written in Rust — https://github.com/TheLunatic1/Glyph
+- **Education**: Daffodil International University — BSc in Computer Science & Engineering (2022 — 2026)
+- **Location**: Dhaka, Bangladesh (UTC+6). Available for remote, on-site and hybrid work.
 - **Website**: https://toha.nratlabs.com/ (Mirror: https://salmantoha.vercel.app/)
 - **GitHub**: https://github.com/TheLunatic1
 - **LinkedIn**: https://www.linkedin.com/in/salman-toha/
 - **Email**: ishrak1846@gmail.com
 - **Phone / WhatsApp**: +8801780106916
 
-## Technical Skills & Arsenal
-- **DevOps & Cloud Infrastructure**: Docker, Docker Compose, Linux VPS (Ubuntu/Debian), Nginx Reverse Proxy with SSL, Cloudflare Zero-Trust Tunnels, Tailscale Mesh, ZeroTier Mesh VPN, GitHub Actions CI/CD, PM2 Process Manager, SSH Hardening, Proxmox VE, KVM.
-- **Frontend Development**: React 19, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS 4, DaisyUI, GSAP Animations, Framer Motion, Three.js, React Router, React Hook Form, Swiper Slider.
-- **CMS & Headless Commerce**: Wix Studio, Wix Headless, Wix Velo, Shopify Headless, Headless CMS integration.
-- **Mobile & Desktop Development**: React Native, Expo SDK, Electron.js (Cross-Platform iOS, Android & Desktop).
-- **Backend & APIs**: Node.js, Express.js, MongoDB, Firebase, JWT Authentication, RESTful APIs, Axios, Resend.
-- **Tools & Workflow**: Git, GitHub, Vercel, Netlify, Postman, n8n Workflow Automation.
-- **CS Fundamentals & Languages**: C++, Python, Java, C, Data Structures & Algorithms, Problem Solving, IoT & Arduino.
-- **Soft Skills & Leadership**: Decision Making, Client Handling, Team Management & Coordination, Technical Leadership, Collaboration, Time Management, Agile Planning.
+## Technical Skills
+- **Frontend**: React, Next.js, TypeScript, JavaScript, Tailwind CSS, shadcn/ui and Radix, TanStack Query, Zustand, React Hook Form, GSAP, Framer Motion, Three.js.
+- **Backend, Data & Systems**: Node.js, Express.js, Rust, Tokio, Axum, SQLx, PostgreSQL, Prisma, MongoDB, Redis / Valkey, REST APIs, WebSockets, JWT authentication and RBAC, Zod, Stripe, Firebase, Resend.
+- **Mobile & Desktop**: React Native, Expo, native Rust desktop apps (iced, egui, Ratatui), Electron.js (earlier work).
+- **DevOps & Infrastructure**: Docker, Docker Compose, GitHub Actions CI/CD, Linux servers, Proxmox / KVM, Nginx, Caddy, Cloudflare Tunnels and Pages, Tailscale, ZeroTier, SSH hardening, Vercel.
+- **AI & Automation**: n8n workflows, MCP servers, OpenAI API, webhooks, Puppeteer.
+- **Testing & Tooling**: Git, GitHub, Playwright, Vitest, Postman.
+- **CMS & Headless Commerce**: Wix Studio, Wix Headless, Wix Velo, Shopify Headless.
+- **CS Fundamentals**: C++, Python, Java, C, data structures and algorithms, IoT and Arduino.
+- **Leadership**: Team leadership, client handling, planning and communication.
 
-## Experience & Career Journey
-1. **Frontend Developer** @ Pixelora Studio [Apr 2026 — Present]
-   - Engineering high-performance, pixel-perfect frontend web solutions and interactive digital products.
-   - Architecting modern React, Next.js, and TypeScript frontends with headless CMS and smooth animations.
-2. **DevOps & Self-Hosted Infrastructure** @ Custom HomeLab Server [2023 — Present]
-   - Engineered, wired, and maintaining a custom self-built physical homelab server running Linux & virtualization.
-   - Orchestrating multi-service Docker workloads, GitHub Actions CI/CD pipelines, Nginx SSL reverse proxies, Cloudflare Tunnels, Tailscale, and ZeroTier mesh networking.
-   - Live Node: https://toha.tail2c2947.ts.net
-3. **Full Stack & Cross-Platform Developer** @ Independent & Open Source [2022 — Present]
-   - Developing scalable full-stack web applications, React Native mobile apps, and Electron.js desktop tools.
-4. **BSc in Computer Science & Engineering** @ Daffodil International University [2022 — 2026]
-   - Final year undergraduate focusing on algorithms, data structures, computer networks, and DBMS.
+## Experience
+1. **Co-Founder · Full-Stack, DevOps & Automation Lead** @ NRAT Labs [2026 — Present]
+   - Co-founded an engineering studio of four building production web applications, infrastructure and automation for clients.
+   - Shipped client platforms including Cuply, Prestige HCS, 1of1hx, Elite Teen Counseling, Procrastinating.com and House & Paw.
+2. **Executive Frontend** @ Pixelora Studio [Apr 2026 — Dec 2026]
+   - Joined as a Frontend Developer and finished as Executive Frontend Team Lead, Custom Development.
+   - Built React, Next.js and TypeScript frontends and headless Wix and Shopify storefronts.
+3. **Self-Hosted Infrastructure & CI/CD** @ Custom HomeLab Server [2023 — Present]
+   - Operates a physical home server running isolated Docker Compose stacks, shipped through gated GitHub Actions pipelines.
+   - Private access over Tailscale and ZeroTier; public endpoints through Cloudflare Tunnels.
+4. **Full Stack, Rust & Cross-Platform Developer** @ Independent & Open Source [2022 — Present]
+   - Created Glyph (Rust: iced, Tokio, russh), plus Rust side projects such as Rustcord.
+   - Builds full-stack web apps and React Native mobile apps.
+5. **BSc in Computer Science & Engineering** @ Daffodil International University [2022 — 2026]
 
-## Featured Links & Documentation
-- [Full LLM Context](/llms-full.txt): Complete detailed text of all projects and experience.
-- [Resume PDF](https://drive.google.com/file/d/1UIIg4Ku7gEiFIh7uSycBlVrCzGkYHIbW/view): Official CV.
-- [GitHub Repositories](https://github.com/TheLunatic1): Active code repositories.
-- [Contact Email](mailto:ishrak1846@gmail.com): Direct communication.
+## Links
+- [Full LLM Context](/llms-full.txt): Detailed text of experience, projects and skills.
+- [Resume PDF](https://drive.google.com/file/d/1UIIg4Ku7gEiFIh7uSycBlVrCzGkYHIbW/view)
+- [GitHub](https://github.com/TheLunatic1)
+- [NRAT Labs](https://www.nratlabs.com/)
+- [Contact Email](mailto:ishrak1846@gmail.com)

@@ -110,7 +110,6 @@ export default function Navbar() {
                 Salman Toha
               </span>
               <span className="hidden sm:inline-flex items-center gap-1 text-[10px] sm:text-xs font-mono text-[var(--neo-text-muted)] font-medium">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
                 Full Stack & DevOps
               </span>
             </div>

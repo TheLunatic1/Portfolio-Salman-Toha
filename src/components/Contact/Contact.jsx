@@ -1,7 +1,8 @@
 import { useState, useRef } from "react";
-import { FaLinkedinIn, FaXTwitter, FaFacebook, FaYoutube, FaGithub, FaWhatsapp, FaEnvelope, FaPhone } from "react-icons/fa6";
+import { FaLinkedinIn, FaXTwitter, FaFacebook, FaGithub, FaWhatsapp, FaEnvelope, FaPhone, FaGlobe } from "react-icons/fa6";
 import { FiCopy, FiCheck, FiSend, FiFileText, FiMapPin } from "react-icons/fi";
 import { gsap, useGSAP } from "../../lib/gsap";
+import ContactForm from "./ContactForm";
 
 export default function Contact() {
   const [copiedEmail, setCopiedEmail] = useState(false);
@@ -85,10 +86,10 @@ export default function Contact() {
             </span>
           </div>
           <h2 className="text-2xl xs:text-3xl sm:text-5xl 2xl:text-6xl font-black font-display text-[var(--neo-text)] tracking-tight">
-            Let's Build Something Resilient
+            Let's Work Together
           </h2>
           <p className="text-xs sm:text-base lg:text-lg 2xl:text-xl text-[var(--neo-text-muted)]">
-            Open for frontend & full-stack development roles, self-hosted DevOps architectures, and engineering collaborations.
+            Available for client projects through NRAT Labs, full-stack and Rust engineering work, and infrastructure consulting.
           </p>
         </div>
 
@@ -106,7 +107,7 @@ export default function Contact() {
                   Direct Email
                 </h3>
                 <p className="text-[11px] sm:text-xs font-mono text-[var(--neo-text-muted)] mb-3">
-                  Fastest response for inquiries & proposals
+                  Best for project enquiries and proposals
                 </p>
                 <a
                   href={`mailto:${email}`}
@@ -144,7 +145,7 @@ export default function Contact() {
                   Phone & WhatsApp
                 </h3>
                 <p className="text-[11px] sm:text-xs font-mono text-[var(--neo-text-muted)] mb-3">
-                  Available for calls, SMS & quick messaging
+                  For calls and quick messages
                 </p>
                 <a
                   href={`https://wa.me/${phone.replace("+", "")}`}
@@ -190,26 +191,29 @@ export default function Contact() {
                   Aftabnagar, Badda, Dhaka, Bangladesh
                 </p>
                 <p className="text-[11px] sm:text-xs text-[var(--neo-text)] leading-relaxed bg-[var(--neo-surface-subtle)] p-3 rounded-xl border border-[var(--neo-border-subtle)] mb-4">
-                  Available for Remote, On-Site, Hybrid, Full-Time &amp; Freelance roles worldwide.
+                  Available for remote, on-site and hybrid work worldwide. Time zone: UTC+6.
                 </p>
               </div>
               <div className="neo-badge neo-badge-amber rounded-lg py-1.5 text-center justify-center text-[10px]">
-                Active & Responsive
+                Remote-first
               </div>
             </div>
 
           </div>
         </div>
 
+        {/* Contact form: messages arrive in the admin inbox */}
+        <ContactForm email={email} />
+
         {/* Social Media Channels Grid (2 per line on mobile, 3 on tablet, 6 on desktop) */}
         <div className="contact-socials-wrapper mb-14 sm:mb-20">
           <div className="neo-box rounded-2xl p-5 sm:p-8 lg:p-10 bg-[var(--neo-surface)]">
             <div className="text-center mb-6 sm:mb-8">
               <h3 className="font-display font-bold text-base sm:text-xl 2xl:text-2xl text-[var(--neo-text)]">
-                Find Me Across The Web
+                Elsewhere Online
               </h3>
               <p className="text-xs sm:text-sm text-[var(--neo-text-muted)] mt-1.5">
-                Connect with me on professional networks, code repos, and social channels.
+                Professional profiles, source code and social channels.
               </p>
             </div>
 
@@ -220,7 +224,7 @@ export default function Contact() {
                 { label: "WhatsApp", icon: FaWhatsapp, href: "https://wa.me/8801780106916", color: "hover:bg-green-600 hover:text-white" },
                 { label: "X / Twitter", icon: FaXTwitter, href: "https://x.com/SalmanToha_", color: "hover:bg-black hover:text-white" },
                 { label: "Facebook", icon: FaFacebook, href: "https://facebook.com/mac.ishrak.1846", color: "hover:bg-blue-700 hover:text-white" },
-                { label: "YouTube", icon: FaYoutube, href: "https://youtube.com", color: "hover:bg-red-600 hover:text-white" },
+                { label: "NRAT Labs", icon: FaGlobe, href: "https://www.nratlabs.com", color: "hover:bg-indigo-600 hover:text-white" },
               ].map((social, idx) => (
                 <a
                   key={idx}
@@ -252,11 +256,11 @@ export default function Contact() {
             href="https://drive.google.com/file/d/1UIIg4Ku7gEiFIh7uSycBlVrCzGkYHIbW/view"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Download Salman Toha Resume in PDF format"
+            aria-label="View Salman Toha's resume as a PDF"
             className="neo-btn neo-btn-amber rounded-xl px-7 sm:px-10 py-3.5 text-xs sm:text-base flex items-center justify-center gap-2.5 w-full sm:w-auto"
           >
             <FiFileText aria-hidden="true" />
-            <span>Download Resume (PDF)</span>
+            <span>View Resume (PDF)</span>
           </a>
         </div>
 

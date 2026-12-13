@@ -1,15 +1,16 @@
 # Salman Toha — Full Stack & DevOps Engineer
-# Complete Portfolio & Knowledge Context for AI Agents (LLMs Full)
+# Complete Portfolio Context for AI Agents (LLMs Full)
 
-## Personal Information & Profile
+## Profile
 - **Full Name**: Salman Toha
-- **Professional Title**: Frontend Developer • Full Stack & DevOps Engineer
-- **Current Position**: Frontend Developer at Pixelora Studio
-- **Current Date Status**: Employed (Apr 2026 — Present)
-- **Location**: Aftabnagar, Badda, Dhaka, Bangladesh
+- **Professional Title**: Full Stack & DevOps Engineer · Co-Founder of NRAT Labs
+- **Current Position**: Co-Founder · Full-Stack, DevOps & Automation Lead at NRAT Labs (2026 — Present)
+- **Previous Position**: Executive Frontend at Pixelora Studio (Apr 2026 — Dec 2026)
+- **Location**: Aftabnagar, Badda, Dhaka, Bangladesh (UTC+6)
 - **Email**: ishrak1846@gmail.com
 - **Phone / WhatsApp**: +880 1780 106916 (wa.me/8801780106916)
 - **Portfolio Website**: https://toha.nratlabs.com/ (Mirror: https://salmantoha.vercel.app/)
+- **Company Website**: https://www.nratlabs.com/
 - **GitHub**: https://github.com/TheLunatic1
 - **LinkedIn**: https://www.linkedin.com/in/salman-toha/
 - **X (Twitter)**: https://x.com/SalmanToha_
@@ -19,149 +20,136 @@
 
 ---
 
-## Biography & Summary
-Salman Toha is a Frontend Developer at Pixelora Studio and a Full Stack & DevOps enthusiast from Dhaka, Bangladesh. He crafts resilient web applications, custom self-hosted server infrastructure (Docker, Linux VPS, Nginx, Cloudflare Tunnels, Tailscale, ZeroTier), and automated GitHub Actions CI/CD pipelines. He is completing his final year in BSc in Computer Science and Engineering at Daffodil International University.
+## Biography
+Salman Toha is a full-stack and DevOps engineer from Dhaka, Bangladesh, and a co-founder of NRAT Labs, an independent engineering studio shipping production web platforms for clients. He builds full-stack products with React, Next.js and Node.js, native desktop and server software in Rust, and the Docker and CI/CD infrastructure they run on. He is the creator of Glyph, an open-source SSH client and MCP server. Before NRAT Labs he worked at Pixelora Studio, finishing as Executive Frontend Team Lead, Custom Development.
 
 ---
 
-## Detailed Professional Experience & Timeline
+## Experience
 
-### 1. Frontend Developer — Pixelora Studio
-- **Period**: April 15, 2026 — Present
-- **Category**: Professional Experience
+### 1. Co-Founder · Full-Stack, DevOps & Automation Lead — NRAT Labs
+- **Period**: 2026 — Present
+- **Website**: https://www.nratlabs.com/
+- **Summary**: Co-founded an engineering studio of four that builds production web applications, storefronts, infrastructure and workflow automation for startups and growing businesses. Leads full-stack delivery, deployment pipelines and automation, working directly with clients from scoping through launch and support.
+- **Highlights**:
+  - Shipped client platforms in healthcare, e-commerce and consumer SaaS, including Cuply, Prestige HCS, 1of1hx, Elite Teen Counseling, Procrastinating.com and House & Paw.
+  - Owns the delivery pipeline: lint, type checks, unit tests, bundle budgets and Playwright end-to-end tests run before deploys.
+  - Runs containerised production services on VPS and self-hosted hardware with Docker Compose.
+  - Automates client intake and internal operations with n8n workflows and MCP tooling.
+- **Tech Stack**: Next.js, React, TypeScript, Node.js, PostgreSQL, MongoDB, Docker, GitHub Actions, n8n.
+
+### 2. Executive Frontend — Pixelora Studio
+- **Period**: April 2026 — December 2026
 - **Location**: Dhaka, Bangladesh
-- **Responsibilities**:
-  - Developing high-performance, pixel-perfect frontend web solutions and interactive digital products at Pixelora Studio.
-  - Engineering modern React, Next.js, and TypeScript architectures with responsive UI systems, headless CMS integrations, and smooth GSAP/Framer animations.
-  - Building client-facing applications and interactive digital products for global clients.
-  - Engineering responsive, scalable web interfaces using React, Next.js, TypeScript & Tailwind CSS.
-  - Integrating headless solutions (Wix Headless, Shopify Headless, REST/GraphQL APIs).
-  - Collaborating closely with cross-functional design, product, and QA teams.
+- **Final Designation**: Executive Frontend Team Lead, Custom Development
+- **Summary**: Joined as a Frontend Developer and finished as Executive Frontend Team Lead, Custom Development. Built and led delivery of custom React, Next.js and TypeScript frontends, headless commerce storefronts and animated marketing sites for international clients.
 - **Tech Stack**: React.js, Next.js, TypeScript, Tailwind CSS, GSAP, Wix Headless, Shopify Headless.
 
-### 2. DevOps & Self-Hosted Infrastructure — Custom HomeLab Server
+### 3. Self-Hosted Infrastructure & CI/CD — Custom HomeLab Server
 - **Period**: 2023 — Present
-- **Category**: DevOps & Cloud
-- **Location**: Physical Server Lab (Dhaka, Bangladesh)
 - **Link**: https://toha.tail2c2947.ts.net
-- **Responsibilities**:
-  - Engineered, wired, and maintaining a custom self-built physical homelab server running Linux & virtualization.
-  - Orchestrating multi-service Docker workloads, automated GitHub Actions CI/CD solutions, Nginx reverse proxies with SSL, zero-trust Cloudflare Tunnels, Tailscale mesh, and private ZeroTier mesh networking.
-  - Built and provisioned custom physical hardware server for self-hosting & cloud workloads.
-  - Engineered automated GitHub Actions CI/CD deployment solutions for zero-downtime shipping.
-  - Containerized multi-service microservices with Docker, Docker Compose, and PM2 process resilience.
-  - Secured internal server access via Cloudflare Zero-Trust Tunnels, Tailscale & ZeroTier mesh VPN.
-  - Configured high-performance Nginx reverse proxies with automated SSL certificate renewal.
-- **Tech Stack**: Custom HomeLab, Docker, Docker Compose, GitHub Actions CI/CD, Linux VPS, Nginx, PM2, Cloudflare Tunnels, Tailscale, ZeroTier, Proxmox VE, KVM.
+- **Summary**: Built and operates a physical home server running Linux and virtualisation, used as the staging and production host for his own services. Each service runs as an isolated Docker Compose stack and ships through gated GitHub Actions pipelines.
+- **Highlights**:
+  - Gated pipelines: every push is type-checked, linted, built and security-scanned before a deploy job is allowed to run.
+  - Deploy jobs rebuild only the affected container over SSH; each stack has its own network and named volumes.
+  - Private access over Tailscale and ZeroTier; public endpoints exposed through Cloudflare Tunnels with TLS.
+  - Hosts n8n automation, databases and Rust services (PostgreSQL, Valkey, Axum).
+- **Tech Stack**: Linux, Docker Compose, GitHub Actions, Proxmox, Nginx, Cloudflare Tunnels, Tailscale, ZeroTier, n8n.
 
-### 3. Full Stack & Cross-Platform Developer — Independent & Open Source
+### 4. Full Stack, Rust & Cross-Platform Developer — Independent & Open Source
 - **Period**: 2022 — Present
-- **Category**: Full Stack & Cross-Platform
-- **Responsibilities**:
-  - Designing and implementing scalable full-stack web, mobile, and desktop applications.
-  - Building performant frontends in React/Next.js paired with robust Node.js/Express and MongoDB backends.
-  - Building native mobile apps with Expo SDK, desktop apps with Electron.js, and workflow automation with n8n.
-  - Developed full-stack web apps with modern React, Next.js, Node.js, and MongoDB.
-  - Built cross-platform iOS & Android mobile apps with React Native & Expo SDK, and desktop apps with Electron.js.
-  - Engineered secure JWT authentication, role-based access control, and payment flows.
-  - Integrated workflow automation and self-hosted pipelines utilizing n8n and webhooks.
-- **Tech Stack**: React.js, React Native, Expo SDK, Electron.js, Node.js, Express.js, MongoDB, n8n, JWT, Tailwind CSS.
+- **Summary**: Designs and builds web, mobile and desktop software end to end. Desktop work has moved from Electron to native Rust.
+- **Highlights**:
+  - Created Glyph: SSH terminal, SFTP, tunnels and an encrypted vault in Rust (iced, Tokio, russh), with a React Native companion app.
+  - Side projects in Rust for fun, such as Rustcord, a self-hosted chat and voice server (Axum, PostgreSQL, egui).
+  - Delivered full-stack web apps with React, Next.js, Node.js and MongoDB, including auth, role-based access and payments.
+  - Built Android and iOS apps with React Native and Expo.
+- **Tech Stack**: Rust, Tokio, Axum, iced, React.js, React Native, Expo, Node.js, MongoDB.
 
-### 4. Academic Foundation — BSc in Computer Science & Engineering
-- **Institution**: Daffodil International University (DIU)
-- **Period**: 2022 — 2026 (Expected)
-- **Current Standing**: 4th Year Undergraduate (Final Year)
-- **Prior Academic Merit**: Higher Secondary Certificate (HSC) GPA: 4.95 / 5.00
-- **Coursework**: Algorithms, Data Structures, Database Management Systems (DBMS), Operating Systems, Computer Networks, Software Engineering Methodologies, Object-Oriented Programming (C++, Java, Python).
+### 5. BSc in Computer Science & Engineering — Daffodil International University
+- **Period**: 2022 — 2026
+- **Prior Academic Merit**: Higher Secondary Certificate (HSC) GPA 4.95 / 5.00
+- **Coursework**: Algorithms, Data Structures, Database Management Systems, Operating Systems, Computer Networks, Software Engineering.
 
 ---
 
-## Comprehensive Technical Arsenal & Skills
+## Selected Projects
 
-### 1. DevOps & Infrastructure
-- Docker & Docker Compose
-- HomeLab Physical Server Architecture
-- Linux VPS (Ubuntu, Debian, Alpine)
-- GitHub Actions CI/CD Pipelines
-- Nginx Reverse Proxy with Automated SSL (Certbot)
-- PM2 Process Manager & Clustering
-- Cloudflare Zero-Trust Tunnels
-- Tailscale Mesh VPN
-- ZeroTier Mesh Networking
-- n8n Self-Hosted Workflow Automation
-- SSH Hardening & Firewall Configuration
-- Proxmox VE / KVM Virtualization
+### Glyph (open source)
+- SSH client, SFTP browser, tunnel manager and MCP server with an encrypted credential vault. Rewritten from Electron to native Rust for version 3.
+- **Stack**: Rust, iced, Tokio, russh, MCP.
+- **Source**: https://github.com/TheLunatic1/Glyph
 
-### 2. Frontend Development
-- React 19 & React 18
-- Next.js (App Router & Pages Router)
-- TypeScript & JavaScript (ES6+)
-- HTML5 & Semantic Web Standards
-- CSS3 & Modern Styling
-- Tailwind CSS 4 & Tailwind CSS 3
-- DaisyUI Component System
-- GSAP (GreenSock) & ScrollTrigger Animations
-- Framer Motion
-- Three.js & React Three Fiber (3D WebGL Rendering)
-- React Router & Navigation
-- React Hook Form & Zod Validation
-- Swiper Slider & UI Carousels
-- Responsive Design (Mobile-First)
+### Prestige Health Care Services (client work, private source)
+- Home-care portal for an Ohio nursing provider: structured care guides, case-manager referral intake and generated PDF documents.
+- **Stack**: React, TypeScript, Express, Prisma.
+- **Live**: https://prestigehcs.com/
 
-### 3. CMS & Headless E-Commerce
-- Wix Studio
-- Wix Headless SDK
-- Wix Velo (Full-stack JavaScript on Wix)
-- Shopify Headless Storefronts
-- Headless CMS Integration
+### 1of1hx (client work, private source)
+- Provenance vault for collectibles and heirlooms with item timelines, ownership transfers, QR lookup and Stripe checkout.
+- **Stack**: Next.js, TypeScript, Express, Prisma, Stripe.
+- **Live**: https://1of1hx.com/
 
-### 4. Mobile & Desktop Cross-Platform Development
-- React Native (iOS & Android)
-- Expo SDK & Expo Application Services (EAS)
-- Electron.js (Desktop Cross-Platform macOS, Windows, Linux)
+### Elite Teen Counseling (client work, private source)
+- Practice website and admin portal for a California counseling practice, with consultation booking, email workflows and an analytics dashboard.
+- **Stack**: Next.js, TypeScript, Express, MongoDB.
+- **Live**: https://eliteteencounseling.com/
 
-### 5. Backend & APIs
-- Node.js Runtime
-- Express.js Framework
-- MongoDB & Mongoose ODM
-- Firebase (Authentication, Firestore, Storage)
-- JWT Authentication & RBAC
-- RESTful API Architecture
-- Axios HTTP Client
-- Resend Email API
+### Procrastinating.com (client work, private source)
+- Digital gifting storefront that generates personalised AI articles and certificates, with live reveal previews and Stripe checkout.
+- **Stack**: React, Express, MongoDB, OpenAI API, Stripe.
+- **Live**: https://procrastinating.com/
 
-### 6. Tools, Platforms & Automation
-- Git Version Control
-- GitHub & GitHub Organizations
-- Vercel Cloud Platform
-- Netlify Cloud Platform
-- Postman API Testing & Automation
-- n8n Automation Workflows
+### Cuply (client work, private source)
+- Café discovery and listing platform for Australia: cafés build their own menu and specials pages, and customers search by state and suburb.
+- **Stack**: Next.js, TypeScript, Tailwind CSS, PostgreSQL.
+- **Live**: https://cuply.com.au/
 
-### 7. Computer Science Fundamentals & Languages
-- C++ (Competitive Programming & Algorithms)
-- Python (Scripting, Automation, AI/ML basics)
-- Java (Object-Oriented Software Design)
-- C Language (Low-level Systems)
-- Problem Solving & DSA
-- IoT & Arduino Microcontrollers
-- AI & Machine Learning Foundations
+### House & Paw (client work, private source)
+- Pet and house-sitting marketplace for South Africa with verified sitter badges, city and pet-experience search, and private in-app messaging.
+- **Live**: https://houseandpaw.co.za/
 
-### 8. Soft Skills & Leadership
-- Decision Making
-- Client Handling & Relationship Management
-- Team Management & Coordination
-- Technical Leadership
-- Cross-Functional Collaboration
-- Agile Time Management & Sprint Planning
-- Technical Documentation & Communication
+### Rustcord (side project, private source)
+- A side project built for fun: a self-hosted chat and voice server written in Rust, with an Axum gateway, PostgreSQL and a native desktop client.
+
+Further open-source repositories are listed at https://github.com/TheLunatic1.
 
 ---
 
-## Machine-Readable API & WebMCP Tool Index
-For AI agents navigating this site:
-- **Hero Section**: `/#hero` — Core credentials, status, 3D interactive avatar.
-- **Experience Section**: `/#experience` — Career timeline and self-hosted homelab link.
-- **Projects Section**: `/#projects` — Dynamic project list loaded from GitHub API (`https://api.github.com/users/TheLunatic1/repos`).
-- **Skills Section**: `/#skills` — Complete interactive skills grid with category filters.
-- **Contact Section**: `/#contact` — Direct channels, social links, and email inquiry form.
+## Technical Skills
+
+### Frontend Development
+React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3, shadcn/ui and Radix, TanStack Query, Zustand, React Hook Form, React Router, GSAP and Framer Motion, Three.js.
+
+### Backend, Data & Systems
+Node.js, Express.js, Rust, Tokio, Axum, SQLx, SSH and SFTP (russh), applied cryptography, PostgreSQL, Prisma ORM, MongoDB, Redis / Valkey, REST APIs, WebSockets, JWT authentication and RBAC, Zod validation, Stripe payments, Firebase, Resend email.
+
+### Mobile & Desktop Apps
+React Native, Expo, native Rust desktop apps (iced, egui, Ratatui), Electron.js (earlier work).
+
+### DevOps & Infrastructure
+Docker, Docker Compose, GitHub Actions CI/CD, Linux servers, HomeLab hardware, Proxmox / KVM, Nginx, Caddy, Cloudflare Tunnels, Cloudflare Pages, Tailscale, ZeroTier, SSH hardening, Vercel.
+
+### AI & Automation
+n8n workflows, MCP servers, OpenAI API, webhooks, Puppeteer.
+
+### Testing & Tooling
+Git, GitHub, Playwright, Vitest, Postman.
+
+### CMS & Headless E-Commerce
+Wix Studio, Wix Headless, Wix Velo, Shopify Headless.
+
+### Computer Science Fundamentals & Languages
+C++, Python, Java, C, problem solving and DSA, IoT and Arduino, AI and ML foundations.
+
+### Leadership & Collaboration
+Team leadership, team coordination, client handling, decision making, communication, agile planning.
+
+---
+
+## Site Map for AI Agents
+- **Hero**: `/#hero` — Role, summary and credentials.
+- **Experience**: `/#experience` — Career timeline.
+- **Projects**: `/#projects` — Curated client and private work, plus public repositories loaded from the GitHub public API (`https://api.github.com/users/TheLunatic1/repos`).
+- **Skills**: `/#skills` — Skills grid with category filters.
+- **Contact**: `/#contact` — Email, phone and social links.

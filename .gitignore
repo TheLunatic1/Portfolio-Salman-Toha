@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local admin data (saved projects and uploaded images when running on your machine)
+.data
+.env

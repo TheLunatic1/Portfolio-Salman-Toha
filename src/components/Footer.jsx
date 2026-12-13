@@ -30,7 +30,7 @@ export default function Footer() {
                 Salman Toha
               </span>
               <span className="text-[11px] sm:text-xs 2xl:text-sm font-mono text-[var(--neo-text-muted)]">
-                Frontend Dev @ Pixelora Studio • Full Stack & DevOps Engineer
+                Co-Founder @ NRAT Labs • Full Stack & DevOps Engineer
               </span>
             </div>
           </div>

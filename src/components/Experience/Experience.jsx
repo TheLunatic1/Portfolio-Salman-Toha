@@ -1,78 +1,100 @@
 import { useRef } from "react";
-import { FiServer, FiCode, FiAward, FiCheckCircle, FiBriefcase, FiExternalLink } from "react-icons/fi";
+import { FiServer, FiCode, FiAward, FiCheckCircle, FiBriefcase, FiExternalLink, FiUsers } from "react-icons/fi";
 import { gsap, useGSAP } from "../../lib/gsap";
 
 const experiences = [
   {
-    period: "April 15, 2026 — Present",
-    category: "Professional Experience",
+    period: "2026 — Present",
+    category: "Current Role",
     badgeColor: "neo-badge-emerald",
-    role: "Frontend Developer",
+    role: "Co-Founder · Full-Stack, DevOps & Automation Lead",
+    company: "NRAT Labs",
+    subtitle: "Independent engineering studio • Dhaka, Bangladesh • Remote worldwide",
+    link: "https://www.nratlabs.com",
+    linkLabel: "nratlabs.com",
+    wide: true,
+    description:
+      "Co-founded an engineering studio of four that builds production web applications, storefronts, infrastructure and workflow automation for startups and growing businesses. I lead full-stack delivery, deployment pipelines and automation, working directly with clients from scoping through launch and support.",
+    highlights: [
+      "Shipped client platforms in healthcare, e-commerce and consumer SaaS, including Cuply, Prestige HCS, 1of1hx, Elite Teen Counseling, Procrastinating.com and House & Paw",
+      "Own the delivery pipeline: lint, type checks, unit tests, bundle budgets and Playwright end-to-end tests run before deploys",
+      "Run containerised production services on VPS and self-hosted hardware with Docker Compose",
+      "Automate client intake and internal operations with n8n workflows and MCP tooling",
+    ],
+    icon: FiBriefcase,
+    techStack: ["Next.js", "React", "TypeScript", "Node.js", "PostgreSQL", "MongoDB", "Docker", "GitHub Actions", "n8n"],
+  },
+  {
+    period: "Apr 2026 — Dec 2026",
+    category: "Professional Experience",
+    badgeColor: "neo-badge-accent",
+    role: "Executive Frontend",
     company: "Pixelora Studio",
     subtitle: "Dhaka, Bangladesh",
     description:
-      "Developing high-performance, pixel-perfect frontend web solutions and interactive digital products at Pixelora Studio. Engineering modern React, Next.js, and TypeScript architectures with responsive UI systems, headless CMS integrations, and smooth GSAP/Framer animations.",
+      "Joined as a Frontend Developer and finished as Executive Frontend Team Lead, Custom Development. Built and led delivery of custom React, Next.js and TypeScript frontends, headless commerce storefronts and animated marketing sites for international clients.",
     highlights: [
-      "Building client-facing applications and interactive digital products for global clients",
-      "Engineering responsive, scalable web interfaces using React, Next.js, TypeScript & Tailwind CSS",
-      "Integrating headless solutions (Wix Headless, Shopify Headless, REST/GraphQL APIs)",
-      "Collaborating closely with cross-functional design, product, and QA teams",
+      "Led the custom development frontend team: planning, code review and client communication",
+      "Built responsive, production interfaces with React, Next.js, TypeScript and Tailwind CSS",
+      "Integrated headless platforms (Wix Headless, Shopify Headless) over REST and GraphQL APIs",
+      "Worked with design, product and QA to ship on client timelines",
     ],
-    icon: FiBriefcase,
+    icon: FiUsers,
     techStack: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "GSAP", "Wix Headless", "Shopify Headless"],
   },
   {
     period: "2023 — Present",
-    category: "DevOps & Cloud",
+    category: "DevOps & Infrastructure",
     badgeColor: "neo-badge-cyan",
-    role: "DevOps & Self-Hosted Infrastructure",
+    role: "Self-Hosted Infrastructure & CI/CD",
     company: "Custom HomeLab Server",
-    subtitle: "Physical Server Lab • Docker • Cloudflare • CI/CD",
+    subtitle: "Physical server • Docker • Cloudflare • Tailscale",
     link: "https://toha.tail2c2947.ts.net",
     linkLabel: "toha.tail2c2947.ts.net",
     description:
-      "Engineered, wired, and maintaining a custom self-built physical homelab server running Linux & virtualization. Orchestrating multi-service Docker workloads, automated GitHub Actions CI/CD solutions, Nginx reverse proxies with SSL, zero-trust Cloudflare Tunnels, Tailscale, and private ZeroTier mesh networking.",
+      "Built and operate a physical home server running Linux and virtualisation, used as the staging and production host for my own services. Each service runs as an isolated Docker Compose stack and ships through gated GitHub Actions pipelines.",
     highlights: [
-      "Built and provisioned custom physical hardware server for self-hosting & cloud workloads",
-      "Engineered automated GitHub Actions CI/CD deployment solutions for zero-downtime shipping",
-      "Containerized multi-service microservices with Docker, Docker Compose, and PM2 process resilience",
-      "Secured internal server access via Cloudflare Zero-Trust Tunnels, Tailscale & ZeroTier mesh VPN",
-      "Configured high-performance Nginx reverse proxies with automated SSL certificate renewal",
+      "Gated pipelines: every push is type-checked, linted, built and security-scanned before a deploy job is allowed to run",
+      "Deploy jobs rebuild only the affected container over SSH; each stack has its own network and named volumes",
+      "Private access over Tailscale and ZeroTier; public endpoints exposed through Cloudflare Tunnels with TLS",
+      "Hosts n8n automation, databases and my Rust services (PostgreSQL, Valkey, Axum)",
     ],
     icon: FiServer,
-    techStack: ["Custom HomeLab", "Docker", "GitHub Actions CI/CD", "Linux VPS", "Nginx", "PM2", "Cloudflare Tunnels", "Tailscale", "ZeroTier"],
+    techStack: ["Linux", "Docker Compose", "GitHub Actions", "Proxmox", "Nginx", "Cloudflare Tunnels", "Tailscale", "ZeroTier", "n8n"],
   },
   {
     period: "2022 — Present",
-    category: "Full Stack & Cross-Platform",
+    category: "Open Source & Independent",
     badgeColor: "neo-badge-accent",
-    role: "Full Stack & Cross-Platform Developer",
+    role: "Full Stack, Rust & Cross-Platform Developer",
     company: "Independent & Open Source",
-    subtitle: "MERN Stack • React Native • Expo SDK • Electron.js • n8n",
+    subtitle: "Rust • MERN • React Native • Expo",
+    link: "https://github.com/TheLunatic1/Glyph",
+    linkLabel: "github.com/TheLunatic1/Glyph",
     description:
-      "Designing and implementing scalable full-stack web, mobile, and desktop applications. Building performant frontends in React/Next.js paired with robust Node.js/Express and MongoDB backends, as well as native mobile apps with Expo SDK, desktop apps with Electron.js, and workflow automation with n8n.",
+      "Design and build web, mobile and desktop software end to end. My desktop work has moved from Electron to native Rust: Glyph, my open-source SSH client and MCP server, was rewritten in Rust for version 3.",
     highlights: [
-      "Developed full-stack web apps with modern React, Next.js, Node.js, and MongoDB",
-      "Built cross-platform iOS & Android mobile apps with React Native & Expo SDK, and desktop apps with Electron.js",
-      "Engineered secure JWT authentication, role-based access control, and payment flows",
-      "Integrated workflow automation and self-hosted pipelines utilizing n8n and webhooks",
+      "Created Glyph: SSH terminal, SFTP, tunnels and an encrypted vault in Rust (iced, Tokio, russh), with a React Native companion app",
+      "Side projects in Rust for fun, such as Rustcord, a self-hosted chat and voice server (Axum, PostgreSQL, egui)",
+      "Delivered full-stack web apps with React, Next.js, Node.js and MongoDB, including auth, role-based access and payments",
+      "Built Android and iOS apps with React Native and Expo",
     ],
     icon: FiCode,
-    techStack: ["React.js", "React Native", "Expo SDK", "Electron.js", "Node.js", "Express.js", "MongoDB", "n8n", "JWT"],
+    techStack: ["Rust", "Tokio", "Axum", "iced", "React.js", "React Native", "Expo", "Node.js", "MongoDB"],
   },
   {
-    period: "2022 — 2026 (Expected)",
-    category: "Education & Foundations",
+    period: "2022 — 2026",
+    category: "Education",
     badgeColor: "neo-badge-amber",
     role: "BSc in Computer Science & Engineering",
     company: "Daffodil International University",
-    subtitle: "4th Year Undergraduate • Dhaka, Bangladesh",
+    subtitle: "Dhaka, Bangladesh",
     description:
-      "Final year computer science undergraduate with strong grounding in algorithms, data structures, computer networks, database systems, and software engineering methodologies. Maintained high academic standing with prior HSC GPA of 4.95 / 5.00.",
+      "Computer science degree with a grounding in algorithms, data structures, computer networks, database systems and software engineering. Earlier: HSC GPA 4.95 / 5.00.",
     highlights: [
-      "Advanced coursework: Data Structures, Algorithms, DBMS, Operating Systems, Computer Networks",
-      "Active problem solver in C, C++, Python, and Java",
-      "Collaborative project leadership and agile software engineering coursework",
+      "Coursework: Data Structures, Algorithms, DBMS, Operating Systems, Computer Networks",
+      "Problem solving in C, C++, Python and Java",
+      "Team projects and software engineering coursework",
     ],
     icon: FiAward,
     techStack: ["Algorithms", "Data Structures", "C++", "Python", "Java", "DBMS", "Computer Networks"],
@@ -122,14 +144,14 @@ export default function Experience() {
         <div className="exp-header text-center max-w-3xl mx-auto mb-10 sm:mb-16 space-y-2.5 sm:space-y-4">
           <div className="inline-flex items-center gap-2">
             <span className="neo-badge neo-badge-accent rounded-full text-[9px] xs:text-[10px] sm:text-xs">
-              // CAREER & INFRASTRUCTURE
+              // CAREER
             </span>
           </div>
           <h2 className="text-2xl xs:text-3xl sm:text-5xl 2xl:text-6xl font-black font-display text-[var(--neo-text)] tracking-tight">
-            Experience & Journey
+            Experience
           </h2>
           <p className="text-xs sm:text-base lg:text-lg 2xl:text-xl text-[var(--neo-text-muted)]">
-            Professional industry experience, custom self-built homelab infrastructure, full-stack creations, and academic foundation.
+            Running an engineering studio, leading a frontend team, operating my own infrastructure, and the open-source work in between.
           </p>
         </div>
 
@@ -140,7 +162,7 @@ export default function Experience() {
             return (
               <div
                 key={index}
-                className="exp-card neo-box neo-hover-lift rounded-2xl p-4 sm:p-7 2xl:p-8 flex flex-col justify-between"
+                className={`exp-card neo-box neo-hover-lift rounded-2xl p-4 sm:p-7 2xl:p-8 flex flex-col justify-between ${exp.wide ? "md:col-span-2" : ""}`}
               >
                 <div>
                   {/* Top Bar: Period & Category Badge */}
@@ -174,7 +196,7 @@ export default function Experience() {
                             href={exp.link}
                             target="_blank"
                             rel="noopener noreferrer"
-                            aria-label={`Visit live self-hosted node at ${exp.linkLabel || exp.link}`}
+                            aria-label={`Visit ${exp.linkLabel || exp.link}`}
                             className="inline-flex items-center gap-1.5 font-mono text-[10px] sm:text-xs font-bold text-cyan-600 dark:text-cyan-400 hover:text-cyan-500 bg-cyan-500/10 hover:bg-cyan-500/20 px-2 py-0.5 rounded-md border border-cyan-500/30 transition-all hover:scale-105"
                           >
                             <FiExternalLink className="text-[10px] sm:text-xs flex-shrink-0" aria-hidden="true" />

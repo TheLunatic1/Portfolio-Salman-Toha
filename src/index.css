@@ -311,3 +311,40 @@
   perspective: 1000px;
   transform-style: preserve-3d;
 }
+/* GitHub activity chart: squares pop in week by week when scrolled into view. */
+@keyframes gh-pop {
+  from { opacity: 0; transform: scale(0.2); }
+  60% { opacity: 1; transform: scale(1.2); }
+  to { opacity: 1; transform: scale(1); }
+}
+.gh-cell { opacity: 0; transition: transform 0.3s ease, opacity 0.3s ease; }
+/* A square the snake has eaten: shrunk to a dot of its own colour until the chart grows back. */
+.gh-visible .gh-cell.gh-eaten { transform: scale(0.3); opacity: 0.6; }
+
+/* The snake: striped blocks in the site's amber, drawn over the chart. */
+.gh-snake { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity 0.4s ease; }
+.gh-snake.gh-snake-on { opacity: 1; }
+.gh-snake span {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 13px;
+  height: 13px;
+  border-radius: 3px;
+  border: 2px solid #121212;
+  background: #fbbf24;
+  transition: transform 140ms linear;
+}
+.gh-snake span:nth-child(even) { background: #121212; border-color: #fbbf24; }
+.gh-snake .gh-snake-head { background: #f59e0b; border-radius: 5px 5px 3px 3px; z-index: 1; }
+/* Eyes, on the side the head is facing. */
+.gh-snake .gh-snake-head::before,
+.gh-snake .gh-snake-head::after { content: ""; position: absolute; top: 1px; width: 3px; height: 3px; border-radius: 50%; background: #121212; }
+.gh-snake .gh-snake-head::before { left: 0; }
+.gh-snake .gh-snake-head::after { right: 0; }
+.gh-visible .gh-cell { opacity: 1; animation: gh-pop 0.4s ease-out backwards; }
+.gh-cell:hover { transform: scale(1.35); }
+@media (prefers-reduced-motion: reduce) {
+  .gh-cell { opacity: 1; }
+  .gh-visible .gh-cell { animation: none; }
+}

@@ -2,7 +2,7 @@
 
 A modern, high-performance personal portfolio featuring a **Minimal Neo-Brutalism** design aesthetic, styled with **Tailwind CSS 4**, animated with **GSAP (GreenSock Animation Platform) + ScrollTrigger**, and enhanced with 3D models via **Three.js / React Three Fiber**.
 
-**Live Demo** → [salmantoha.vercel.app](https://salmantoha.vercel.app/)
+**Live** → [toha.nratlabs.com](https://toha.nratlabs.com/) (mirror: [salmantoha.vercel.app](https://salmantoha.vercel.app/))
 
 ---
 
@@ -14,13 +14,13 @@ A modern, high-performance personal portfolio featuring a **Minimal Neo-Brutalis
 ---
 
 ### Core Skill Categories
-1. **DevOps & Infrastructure**: Docker, Docker Compose, Linux VPS (Ubuntu/Debian), Nginx Reverse Proxy, PM2 Process Manager, Cloudflare Tunnels, Tailscale, ZeroTier Mesh Network, GitHub Actions CI/CD, SSH Hardening, KVM / QEMU.
-2. **Frontend Development**: React 19, Next.js, TypeScript, JavaScript, Tailwind CSS 4, GSAP & Framer Motion, Three.js, React Router, React Hook Form, Swiper Slider.
-3. **Mobile & Desktop Development**: React Native, Expo SDK, Electron.js, Android & iOS cross-platform.
-4. **Backend & APIs**: Node.js, Express.js, MongoDB, Firebase, JWT Authentication, RESTful APIs, Axios, Resend.
-5. **Tools & Platforms**: Git, GitHub, Vercel, Netlify, Postman, Wix CMS.
-6. **Computer Science & Languages**: C, C++, Python, Java, Problem Solving / DSA, IoT & Arduino, AI & ML fundamentals.
-7. **Soft Skills & Leadership**: Decision Making, Client Handling & Communication, Team Management & Coordination, Technical Leadership, Agile Planning.
+1. **Frontend Development**: React, Next.js, TypeScript, Tailwind CSS, shadcn/ui, TanStack Query, GSAP & Framer Motion, Three.js.
+2. **Backend, Data & Systems**: Node.js, Express.js, Rust, Tokio, Axum, SQLx, PostgreSQL, Prisma, MongoDB, Redis / Valkey, JWT authentication, Stripe.
+4. **Mobile & Desktop Apps**: React Native, Expo, native Rust desktop apps, Electron.js (earlier work).
+5. **DevOps & Infrastructure**: Docker, Docker Compose, GitHub Actions CI/CD, Linux, Proxmox, Nginx, Caddy, Cloudflare Tunnels, Tailscale, ZeroTier.
+6. **AI & Automation**: n8n, MCP servers, OpenAI API.
+7. **Computer Science & Languages**: C, C++, Python, Java, problem solving / DSA, IoT & Arduino.
+8. **Leadership**: Team leadership, client handling, planning and communication.
 
 ---
 
@@ -31,7 +31,20 @@ A modern, high-performance personal portfolio featuring a **Minimal Neo-Brutalis
 - **3D Graphics**: Three.js + @react-three/fiber + @react-three/drei
 - **Icons**: React Icons (`react-icons/si`, `react-icons/fa6`, `react-icons/fi`)
 - **Typewriter**: `react-type-animation`
-- **Deployment**: Vercel Serverless Functions (`api/github.js`) + Edge Network
+- **Deployment**: Vercel (static build, plus functions in `api/` for the sitemap, robots.txt and the projects admin)
+
+---
+
+### How the Projects section gets its data
+No GitHub token is used anywhere in this site.
+
+- **Client and private work** is edited in the admin panel at `/admin` (add, edit, reorder, hide, upload screenshots). Until something is saved there, the starting list in `src/data/projects.js` is shown.
+- **Admin setup on Vercel**: set an `ADMIN_PASSWORD` environment variable (12+ characters) and connect a public Vercel Blob store to the project, which adds `BLOB_READ_WRITE_TOKEN` automatically. Saved projects and uploaded images live in that store.
+- **Contact form**: messages sent from the site are stored encrypted and read under "Messages" in the admin panel. The encryption key comes from `ADMIN_PASSWORD`, so changing that password makes older messages unreadable.
+- **Two-step sign-in (optional)**: the "Security" tab in the admin panel walks through it. It is switched on by an `ADMIN_TOTP_SECRET` environment variable.
+- **Admin on your own machine**: `npm run dev`, open `/admin`, and sign in with the password in `.env.local`. Changes are saved to the git-ignored `.data/` folder.
+- **Public repositories** are read in the browser from GitHub's public API (`src/lib/github.js`). Forks and repositories without a description are skipped, so give a repo a description on GitHub to make it appear.
+- A curated entry with a `repo` name replaces the auto-synced card for that repository and picks up its live star count.
 
 ---
 
@@ -44,8 +57,10 @@ src/
 ├── index.css                   Neo-Brutalist CSS design system & tokens
 ├── context/
 │   └── ThemeContext.jsx        Light / Dark Neo-Brutalist theme context
+├── data/
+│   └── projects.js             Curated client, private and featured projects
 ├── lib/
-│   ├── github.js               GitHub API fetcher with curated offline fallbacks
+│   ├── github.js               Public GitHub API fetcher merged with the curated list
 │   └── gsap.js                 GSAP & ScrollTrigger setup and helpers
 └── components/
     ├── Navbar.jsx              Floating Neo-Brutalist header & theme switch

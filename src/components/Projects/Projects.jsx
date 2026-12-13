@@ -1,6 +1,7 @@
 import { useState, useEffect, useRef, useMemo } from "react";
 import ProjectCard from "./ProjectCard";
 import SkeletonCard from "./SkeletonCard";
+import GitHubActivity from "./GitHubActivity";
 import { fetchRepos } from "../../lib/github";
 import { FiFolder } from "react-icons/fi";
 import { gsap, useGSAP } from "../../lib/gsap";
@@ -20,39 +21,10 @@ export default function Projects() {
     });
   }, []);
 
-  // Filter projects by tags/languages
+  // Each project carries its own category list (see src/data/projects.js and src/lib/github.js)
   const filteredRepos = useMemo(() => {
     if (selectedFilter === "all") return repos;
-    if (selectedFilter === "fullstack") {
-      return repos.filter(
-        (r) =>
-          r.topics?.some((t) => ["react", "nextjs", "mern", "fullstack", "node", "express", "mongo"].includes(t.toLowerCase())) ||
-          ["JavaScript", "TypeScript", "HTML"].includes(r.language)
-      );
-    }
-    if (selectedFilter === "devops") {
-      return repos.filter(
-        (r) =>
-          r.topics?.some((t) => ["docker", "devops", "nginx", "cloudflare", "linux", "homelab", "bash"].includes(t.toLowerCase())) ||
-          ["Docker", "Shell"].includes(r.language) ||
-          r.name.toLowerCase().includes("devops") ||
-          r.name.toLowerCase().includes("server")
-      );
-    }
-    if (selectedFilter === "mobile") {
-      return repos.filter(
-        (r) =>
-          r.topics?.some((t) => ["react-native", "expo", "mobile", "ios", "android"].includes(t.toLowerCase())) ||
-          r.name.toLowerCase().includes("mobile") ||
-          r.name.toLowerCase().includes("native")
-      );
-    }
-    if (selectedFilter === "featured") {
-      return repos.filter(
-        (r) => (r.private && r.stargazers_count > 0) || (!r.private && r.stargazers_count > 0) || r.topics?.includes("featured")
-      );
-    }
-    return repos;
+    return repos.filter((r) => r.categories?.includes(selectedFilter));
   }, [repos, selectedFilter]);
 
   const displayedRepos = filteredRepos.slice(0, displayedCount);
@@ -103,24 +75,25 @@ export default function Projects() {
         <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-12 space-y-2.5 sm:space-y-4">
           <div className="inline-flex items-center gap-2">
             <span className="neo-badge neo-badge-amber rounded-full text-[9px] xs:text-[10px] sm:text-xs">
-              // RECENT CREATIONS
+              // SELECTED WORK
             </span>
           </div>
           <h2 className="text-2xl xs:text-3xl sm:text-5xl 2xl:text-6xl font-black font-display text-[var(--neo-text)] tracking-tight">
-            Featured Projects
+            Projects
           </h2>
           <p className="text-xs sm:text-base lg:text-lg 2xl:text-xl text-[var(--neo-text-muted)]">
-            Auto-synced directly from GitHub repositories — featuring full-stack web apps, DevOps automation, and mobile systems.
+            Client work shipped through NRAT Labs, alongside open-source projects synced from my public GitHub.
           </p>
         </div>
 
         {/* Filter Tabs Bar */}
         <div className="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 mb-8 sm:mb-12">
           {[
-            { id: "all", label: "All Repositories" },
-            { id: "featured", label: "★ Starred & Featured" },
-            { id: "fullstack", label: "Web & Full Stack" },
-            { id: "devops", label: "DevOps & Cloud" },
+            { id: "all", label: "All Projects" },
+            { id: "client", label: "Client Work" },
+            { id: "opensource", label: "Open Source" },
+            { id: "web", label: "Web & Full Stack" },
+            { id: "systems", label: "Systems & DevOps" },
             { id: "mobile", label: "Mobile Apps" },
           ].map((tab) => (
             <button
@@ -159,7 +132,7 @@ export default function Projects() {
               No projects found
             </h3>
             <p className="text-xs sm:text-sm text-[var(--neo-text-muted)] mb-4">
-              Try switching back to "All Repositories" to explore all public code.
+              Nothing in this category yet. Switch back to all projects.
             </p>
             <button
               onClick={() => setSelectedFilter("all")}
@@ -197,6 +170,8 @@ export default function Projects() {
             </div>
           </div>
         )}
+
+        <GitHubActivity />
 
       </div>
     </section>
