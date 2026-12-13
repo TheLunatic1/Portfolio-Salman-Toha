@@ -5,8 +5,9 @@ import crypto from 'node:crypto';
 import { curatedProjects } from '../../src/data/projects.js';
 
 // Where admin edits are kept:
-//   - On Vercel: a Vercel Blob store (needs BLOB_READ_WRITE_TOKEN, which Vercel
-//     adds automatically when a public Blob store is connected to the project).
+//   - On Vercel: a public Vercel Blob store connected to the project. Vercel
+//     then provides BLOB_STORE_ID (the store signs requests with the project's
+//     own identity, no stored key) or, on older setups, BLOB_READ_WRITE_TOKEN.
 //   - On your own machine: plain files under .data/ (ignored by git).
 // Until something is saved, the list in src/data/projects.js is used.
 
@@ -16,7 +17,7 @@ const LOCAL_FILE = path.join(LOCAL_DIR, 'projects.json');
 export const LOCAL_UPLOADS = path.join(LOCAL_DIR, 'uploads');
 
 export function storageMode() {
-  if (process.env.BLOB_READ_WRITE_TOKEN) return 'blob';
+  if (process.env.BLOB_READ_WRITE_TOKEN || process.env.BLOB_STORE_ID) return 'blob';
   if (!process.env.VERCEL) return 'file';
   return 'none';
 }

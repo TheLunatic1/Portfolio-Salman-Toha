@@ -39,7 +39,7 @@ A modern, high-performance personal portfolio featuring a **Minimal Neo-Brutalis
 No GitHub token is used anywhere in this site.
 
 - **Client and private work** is edited in the admin panel at `/admin` (add, edit, reorder, hide, upload screenshots). Until something is saved there, the starting list in `src/data/projects.js` is shown.
-- **Admin setup on Vercel**: set an `ADMIN_PASSWORD` environment variable (12+ characters) and connect a public Vercel Blob store to the project, which adds `BLOB_READ_WRITE_TOKEN` automatically. Saved projects and uploaded images live in that store.
+- **Admin setup on Vercel**: set an `ADMIN_PASSWORD` environment variable (12+ characters) and connect a public Vercel Blob store to the project, which adds `BLOB_STORE_ID` (or `BLOB_READ_WRITE_TOKEN` on older setups) automatically. Saved projects and uploaded images live in that store.
 - **Contact form**: messages sent from the site are stored encrypted and read under "Messages" in the admin panel. The encryption key comes from `ADMIN_PASSWORD`, so changing that password makes older messages unreadable.
 - **Two-step sign-in (optional)**: the "Security" tab in the admin panel walks through it. It is switched on by an `ADMIN_TOTP_SECRET` environment variable.
 - **Admin on your own machine**: `npm run dev`, open `/admin`, and sign in with the password in `.env.local`. Changes are saved to the git-ignored `.data/` folder.

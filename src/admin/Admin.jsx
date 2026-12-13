@@ -308,9 +308,12 @@ function Dashboard({ storage, onDirtyChange }) {
         setProjects([...data.projects, ...unlisted]);
       })
       .catch((err) => setMessage({ type: "error", text: err.message }));
-    api("/api/local-repos")
-      .then((data) => setLocalRepos(data))
-      .catch(() => setLocalRepos(null));
+    // Folder import only exists when the site runs on your own computer.
+    if (["localhost", "127.0.0.1", "[::1]"].includes(window.location.hostname)) {
+      api("/api/local-repos")
+        .then((data) => setLocalRepos(data))
+        .catch(() => setLocalRepos(null));
+    }
   }, []);
 
   // Warn before leaving with unsaved edits.
